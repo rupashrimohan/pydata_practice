@@ -1,6 +1,6 @@
 import pandas as pd
 
-my_df_loaded_csv = pd.read_csv("my_df.csv", index_col=0)
+my_df_loaded_csv = pd.read_csv("pandas/my_df.csv", index_col=0)
 print("Data loaded from csv\n", my_df_loaded_csv)
 
 # load from website

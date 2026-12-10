@@ -9,12 +9,12 @@ my_df = pd.DataFrame(
 )
 
 print("\nDataframe\n", my_df)
-my_df.to_csv("my_df.csv")
-my_df.to_html("my_df.html")
-my_df.to_json("my_df.json")
+my_df.to_csv("pandas/my_df.csv")
+my_df.to_html("pandas/my_df.html")
+my_df.to_json("pandas/my_df.json")
 
 
-for filename in ("my_df.csv", "my_df.html", "my_df.json"):
+for filename in ("pandas/my_df.csv", "pandas/my_df.html", "pandas/my_df.json"):
     print("#", filename)
     print(Path(filename).read_text())
     print()
